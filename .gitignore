@@ -1,0 +1,21 @@
+# data (download separately - see data/README.md)
+*.tsv
+!tables/*.tsv
+data/*.tsv
+
+# rebuilt objects
+objects_rebuilt/
+*.rds
+reanalysis_v3_tmp/
+
+# rendered manuscripts
+*.docx
+*.pdf
+
+# R / OS noise
+.Rhistory
+.RData
+.Rproj.user/
+Thumbs.db
+.DS_Store
+legacy_exploration/

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or the k80/MDE diagnostic, please cite the manuscript below."
+title: "One plate per condition: a protocol for deciding whether plate-level inference is identifiable in plate-based single-cell transcriptomics - code and analysis outputs"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Weiran
+    affiliation: "Department of Disinfection Surveillance and Vector Control, Hangzhou Center for Disease Control and Prevention; Zhejiang Key Laboratory of Multi-Omics in Infection and Immunity"
+version: 1.0.1
+date-released: "2026-12-11"
+license: MIT
+repository-code: "https://github.com/<to-be-filled>/plate-identifiability"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.<to-be-filled>"
+    description: "Zenodo archive of this release (to be minted at submission)"
+references:
+  - type: article
+    title: "One plate per condition: a protocol for deciding whether plate-level inference is identifiable in plate-based single-cell transcriptomics"
+    authors:
+      - family-names: Wang
+        given-names: Weiran
+    journal: Briefings in Bioinformatics
+    status: submitted
+  - type: article
+    title: "Single-cell virus RNA sequencing reveals ... (viscRNA-Seq dataset)"
+    authors:
+      - family-names: Hsu
+    doi: "10.7554/eLife.32942"
+    journal: eLife
+    year: 2022
