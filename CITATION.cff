@@ -7,13 +7,9 @@ authors:
     given-names: Weiran
     affiliation: "Department of Disinfection Surveillance and Vector Control, Hangzhou Center for Disease Control and Prevention; Zhejiang Key Laboratory of Multi-Omics in Infection and Immunity"
 version: 1.0.1
-date-released: "2026-12-11"
+date-released: "2026-12-23"
 license: MIT
-repository-code: "https://github.com/<to-be-filled>/plate-identifiability"
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.<to-be-filled>"
-    description: "Zenodo archive of this release (to be minted at submission)"
+repository-code: "https://github.com/Weiran-Wang777/plate-identifiability"
 references:
   - type: article
     title: "One plate per condition: a protocol for deciding whether plate-level inference is identifiable in plate-based single-cell transcriptomics"

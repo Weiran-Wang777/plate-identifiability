@@ -33,6 +33,8 @@ Threshold table (Table 2): ICC 0.50 → **32** plates; ICC 0.65 → **14**; ICC 
 
 All input data are public and are **not** redistributed here.
 
+The code and the derived tables in `tables/` and `figures/` are released under the MIT licence (see `LICENSE`). The original eLife 32942 and GSE145815 data remain under their own licences (CC BY 4.0 for eLife 32942) and are not relicensed here.
+
 - Source: Hsu et al., *eLife* **32942** (viscRNA-Seq of DENV- and ZIKA-infected Huh7 cells), DOI `10.7554/eLife.32942`, supplementary file 7.
 - Download and place these four files in the repository root:
   - `DENV_counts.tsv` (Ensembl ID × cell, 60,619 × 1,356)
